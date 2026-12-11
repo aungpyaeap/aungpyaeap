@@ -1,7 +1,5 @@
 # Aung Pyae
 
----
-
 - 🎓 **Education:** PhD in Computing – Sunway University.
 
 ---
